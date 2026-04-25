@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cos1vubclb8o1"]
+
+[ext_resource type="Script" uid="uid://cbq13wtslni3y" path="res://scripts/card.gd" id="1_d81rb"]
+
+[node name="Card" type="Control" unique_id=99804232]
+custom_minimum_size = Vector2(169, 245)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 169.0
+offset_bottom = 245.0
+script = ExtResource("1_d81rb")
+metadata/_edit_group_ = true
+metadata/_edit_lock_ = true
+
+[node name="CardTexture" type="TextureRect" parent="." unique_id=106237132]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
